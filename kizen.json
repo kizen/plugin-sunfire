@@ -6,6 +6,8 @@
     "api_name": "sunfire",
     "description": "Quote and apply with SunFire",
     "categories": ["insurance"],
+    "is_beta": false,
+    "support_type": "kizen_supported",
     "external_link": "https://www.sunfireinc.com/quoting-enrollment/",
     "release_branches": ["main"],
     "release_environments": ["dev", "fmo"],
